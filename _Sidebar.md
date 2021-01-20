@@ -1,3 +1,0 @@
-## Home
-* InstantPot
-* Air Fryer
