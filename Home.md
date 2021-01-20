@@ -11,5 +11,5 @@
 ### Instant pot
 * [[Frijoles-(Instant-Pot-6-qt)]]
 ### Dutch Oven:
-* [[Mushroom-Korma-🍄]]
+* [[Mushroom Korma 🍄]]
 * [[Palak Paneer 🥬]]
