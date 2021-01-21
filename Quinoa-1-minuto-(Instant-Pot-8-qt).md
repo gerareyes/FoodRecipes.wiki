@@ -1,7 +1,7 @@
 
 ## Ingredientes
-* 2 Tazas de quinoa blanca (previamente lavada y seca)
-* 3 Tazas de agua fría (pueden sustituir por **chicken broth o bone broth**)
+* 1 Tazas de quinoa blanca (previamente lavada y seca)
+* 1½ Tazas de agua fría (pueden sustituir por **chicken broth o bone broth**)
 * ⅓ Cebolla blanca
 * 1 Diente de ajo
 * 1 Cucharadita de aceite de oliva
