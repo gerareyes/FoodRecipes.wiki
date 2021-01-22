@@ -6,3 +6,4 @@
 ### Dutch Oven:
 * [[Mushroom Korma 🍄]]
 * [[Palak Paneer 🥬]]
+* [[Curry Japones 🍛]]
